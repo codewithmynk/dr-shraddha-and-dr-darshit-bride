@@ -180,7 +180,7 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 @media(min-width:740px){.g-seal{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:4;width:58px;height:58px;border-radius:50%;
   background:radial-gradient(circle at 30% 30%,var(--gold-bright),var(--gold));border:2px solid #fff6dc;
   box-shadow:0 10px 26px rgba(0,0,0,.5);display:grid;place-items:center;color:var(--plum-deep);font-family:"Playfair Display",serif;font-size:.9rem;font-weight:700;letter-spacing:.04em;pointer-events:none}}
-.g-frame{position:relative;padding:12px 12px 14px;background:linear-gradient(155deg,#fffdf8,#f5e7cb);border:2px solid var(--gold-bright);
+.g-frame{position:relative;padding:10px;background:linear-gradient(155deg,#fffdf8,#f5e7cb);border:2px solid var(--gold-bright);
   border-radius:1.35rem;box-shadow:0 26px 54px rgba(0,0,0,.48),inset 0 0 0 1px rgba(181,131,42,.35);cursor:zoom-in;
   transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s ease}
 .g-frame:nth-of-type(1){transform:rotate(-1.8deg)}
@@ -514,7 +514,7 @@ const html = `
     </div>
     <div class="duo-gallery">
       <div class="g-seal" aria-hidden="true">S &hearts; D</div>
-      ${C.photos.map(p => `<figure class="g-frame" tabindex="0" role="button" data-src="${src(p.key)}"><div class="g-mat"><img src="${src(p.key)}" alt="${esc(p.alt)}" loading="lazy"></div><figcaption class="g-cap"><span class="g-cap-title">${both(p.caption)}</span><span class="g-cap-pill">${both({ gu: "જુઓ", en: "View" })}</span></figcaption></figure>`).join("")}
+      ${C.photos.map(p => `<figure class="g-frame" tabindex="0" role="button" data-src="${src(p.key)}"><div class="g-mat"><img src="${src(p.key)}" alt="${esc(p.alt)}" loading="lazy"></div></figure>`).join("")}
     </div>
   </div>
 </section>
