@@ -202,22 +202,22 @@ body[data-lang] #app .lang-switch button{display:inline-flex!important}
 <script>
 const CONFIG = {
   hashtag: "#ShraddhaWedsDarshit",
-  weddingAt: "2026-12-11T19:00:00+05:30",
+  weddingAt: "2026-12-11T19:15:00+05:30",
   kind: { gu: "શુભ વિવાહ (કન્યાપક્ષ)", en: "Shubh Vivah (Bride's Side)" },
   dateRange: { gu: "શુક્રવાર, ૧૧ ડિસેમ્બર ૨૦૨૬ · સંવત ૨૦૮૩, માગશર સુદ ૨", en: "Friday, 11 December 2026 · Samvat 2083, Magshar Sud 2" },
   bride: {
     first: { gu: "ડૉ. શ્રદ્ધા", en: "Dr. Shraddha" },
     full: { gu: "ચિ.ડૉ. શ્રદ્ધા", en: "Dr. Shraddha Patel" },
-    degree: "M.S. O & G",
-    parents: { gu: "ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ તથા શ્રીમતી દીપ્તિબેન કિરીટભાઈ પટેલના સુપુત્રી",
-               en: "Daughter of Dr. Kiritbhai Prabhudas Patel & Smt. Diptiben Kiritbhai Patel" }
+    degree: "M.S. (Ob & Gy)",
+    parents: { gu: "ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ તથા અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલના સુપુત્રી · સ્વ. શ્રી પ્રભુદાસ મંગળભાઈ પટેલ તથા સ્વ. અરૂણાબેન પ્રભુદાસના પૌત્રી",
+               en: "Daughter of Dr. Kiritbhai Prabhudas Patel & Smt. Diptiben Kiritbhai Patel · Granddaughter of Late Shri Prabhudas Mangalbhai Patel & Late Arunaben Prabhudas" }
   },
   groom: {
     first: { gu: "ડૉ. દર્શિત", en: "Dr. Darshit" },
     full: { gu: "ચિ.ડૉ. દર્શિત", en: "Dr. Darshit Patel" },
-    degree: "M.S. Ortho",
-    parents: { gu: "ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના સુપુત્ર",
-               en: "Son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben (Pinkiben) Bharatbhai Patel" }
+    degree: "M.S. (Ortho)",
+    parents: { gu: "ગામ: સવગઢ (હાલ સંતરામપુર) નિવાસી ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા અ.સૌ. લતાબેન ભરતભાઈ પટેલના સુપુત્ર",
+               en: "Son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben Bharatbhai Patel (Savgadh, currently Santrampur)" }
   },
   photos: [
     { key: "dsCouple", alt: "Dr. Shraddha and Dr. Darshit", shape: "arch" },
@@ -225,54 +225,66 @@ const CONFIG = {
   ],
   audio: { doorOpen: "audioDoor", tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" }, defaultMood: "sacred" },
   blessing: {
-    invocation: { gu: "॥ શ્રી ગણેશાય નમઃ ॥", en: "Shree Ganeshay Namah" },
-    invite: { gu: "સહર્ષ જણાવવાનું કે શ્રી ગણેશજીની અસીમ કૃપાથી અમારી સુપુત્રી ચિ.ડૉ. શ્રદ્ધાના શુભ લગ્ન ડૉ. ભરતભાઈ કુબેરભાઈ પટેલના સુપુત્ર ચિ.ડૉ. દર્શિત સાથે સંવત ૨૦૮૩ ને માગશર સુદ - ૨ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ ના શુભ દિને નિર્ધાર્યા છે. તો આ શુભ પ્રસંગે નવદંપતિને આશીર્વાદ આપવા આપ સહકુટુંબ પધારશોજી.",
-              en: "By the boundless grace of Lord Ganesha, the wedding of our beloved daughter Dr. Shraddha with Dr. Darshit (son of Dr. Bharatbhai Kuberbhai Patel) is fixed for Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and bless the couple." },
-    from: { gu: "લિ. ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ તથા શ્રીમતી દીપ્તિબેન કિરીટભાઈ પટેલ તથા સર્વ કુટુંબીજનો", en: "With love, Dr. Kiritbhai Prabhudas Patel, Smt. Diptiben Kiritbhai Patel & Family" }
+    invocation: { gu: "॥ જય શ્રી અંબે ॥", en: "Jay Shree Ambe" },
+    shloka: { gu: "॥ વક્રતુંડ મહાકાય સૂર્યકોટી સમપ્રભ, નિર્વિઘ્ને કુરુ મે દેવ સર્વકાર્યેષુ સર્વદા ॥", en: "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarva-Karyeshu Sarvada" },
+    greeting: { gu: "સ્વસ્તિ શ્રી ગામ કોઠંબાથી આમંત્રણ પાઠવનાર સ્વ. શ્રી પ્રભુદાસ મંગળભાઈ પટેલ તથા સ્વ. અરૂણાબેન પ્રભુદાસના જય શ્રી કૃષ્ણ વાંચશોજી.",
+                en: "From Kothamba, Late Shri Prabhudas Mangalbhai Patel & Late Arunaben Prabhudas send warm greetings of Jay Shree Krishna." },
+    invite: { gu: "સહર્ષ જણાવવાનું કે શ્રી અંબેમાની અસીમ કૃપાથી અમારા સુપુત્ર શ્રી ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ તથા અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલની સુપુત્રી ચિ.ડૉ. શ્રદ્ધા સંગ ચિ.ડૉ. દર્શિત (ગામ: સવગઢ, હાલ સંતરામપુર નિવાસી શ્રી ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા અ.સૌ. લતાબેન ભરતભાઈ પટેલના સુપુત્ર સાથે) સંવત ૨૦૮૩ના માગશર સુદ બીજ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ના શુભ દિને વૈદિક મંત્રોના ધ્વનિ અને અગ્નિદેવની પવિત્ર સાક્ષીએ સપ્તપદીના સાત ફેરા ફરીને પ્રભુતામાં પગલાં પાડશે. તો આ શુભ પ્રસંગે નવદંપતિને અંતઃકરણના આશીર્વાદ આપવા સહપરિવાર પધારી શોભામાં અભિવૃદ્ધિ કરશોજી.",
+              en: "By the boundless grace of Maa Ambe, Dr. Shraddha (daughter of Dr. Kiritbhai Prabhudas Patel & Smt. Diptiben Kiritbhai Patel) and Dr. Darshit (son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben Bharatbhai Patel of Savgadh / Santrampur) will unite in sacred marriage on Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and bless the couple." },
+    from: { gu: "લિ. ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ, અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલ, ડૉ. શ્રેય કિરીટભાઈ પટેલ (M.B.B.S., D.M.R.E., M.D. General Medicine) તથા સર્વ કુટુંબીજનો",
+            en: "With love, Dr. Kiritbhai Prabhudas Patel, Smt. Diptiben Kiritbhai Patel, Dr. Shrey Kiritbhai Patel (M.B.B.S., D.M.R.E., M.D. General Medicine) & Family" }
   },
   families: [
     { side: { gu: "નિમંત્રક (કન્યાપક્ષ)", en: "Inviting You (Bride's Side)" }, name: { gu: "પટેલ પરિવાર", en: "Patel Parivar" },
-      place: { gu: "[PLACEHOLDER: કન્યાપક્ષ ગામ/શહેર]", en: "[PLACEHOLDER: Bride Family Location]" },
+      place: { gu: "મુ.પો.તા. કોઠંબા, જિ. મહીસાગર", en: "Kothamba, Dist. Mahisagar" },
       members: [
         { gu: "ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ", en: "Dr. Kiritbhai Prabhudas Patel" },
-        { gu: "શ્રીમતી દીપ્તિબેન કિરીટભાઈ પટેલ", en: "Smt. Diptiben Kiritbhai Patel" },
-        { gu: "[PLACEHOLDER: અન્ય પરિવારજન]", en: "[PLACEHOLDER: Additional Family Members]" } ] },
+        { gu: "અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલ", en: "Smt. Diptiben Kiritbhai Patel" },
+        { gu: "ડૉ. શ્રેય કિરીટભાઈ પટેલ (M.B.B.S., D.M.R.E., M.D. General Medicine)", en: "Dr. Shrey Kiritbhai Patel (M.B.B.S., D.M.R.E., M.D. General Medicine)" } ] },
     { side: { gu: "વરપક્ષ", en: "Groom's Family" }, name: { gu: "પટેલ પરિવાર", en: "Patel Parivar" },
-      place: { gu: "મુ. સવગઢ, તા. ગોધર, જિ. મહીસાગર", en: "Savgadh, Ta. Godhar, Dist. Mahisagar" },
+      place: { gu: "ગામ: સવગઢ (હાલ સંતરામપુર)", en: "Savgadh (Currently Santrampur)" },
       members: [
         { gu: "ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ", en: "Dr. Bharatbhai Kuberbhai Patel" },
-        { gu: "શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલ", en: "Smt. Lataben (Pinkiben) Bharatbhai Patel" } ] },
+        { gu: "અ.સૌ. લતાબેન ભરતભાઈ પટેલ", en: "Smt. Lataben Bharatbhai Patel" } ] },
     { side: { gu: "મામેરું શોભાવશે", en: "Mameru" }, name: { gu: "મોસાળ પક્ષ", en: "Maternal Family" },
-      place: { gu: "[PLACEHOLDER: મોસાળ પક્ષ ગામ]", en: "[PLACEHOLDER: Maternal Village]" },
-      members: [ { gu: "[PLACEHOLDER: મોસાળ પક્ષના નામ]", en: "[PLACEHOLDER: Maternal Family Names]" } ] }
+      place: { gu: "વરધરી નિવાસી", en: "Vardhari" },
+      members: [
+        { gu: "શ્રી ધીરુભાઈ મંગળભાઈ પટેલ", en: "Shri Dhirubhai Mangalbhai Patel" },
+        { gu: "સ્વ. કાન્તાબેન ધીરુભાઈ પટેલ", en: "Late Smt. Kantaben Dhirubhai Patel" },
+        { gu: "શ્રી શ્વેતાંગકુમાર ધીરુભાઈ પટેલ", en: "Shri Shwetangkumar Dhirubhai Patel" },
+        { gu: "અ.સૌ. રેણુકા શ્વેતાંગકુમાર પટેલ", en: "Smt. Renuka Shwetangkumar Patel" },
+        { gu: "ચિ. આર્યા તથા ચિ. આરાધ્યા", en: "Aarya & Aaradhya" } ] }
   ],
   contact: {
     label: { gu: "સંપર્ક", en: "Contact" },
-    phones: ["[PLACEHOLDER: Bride Family Phone 1]", "[PLACEHOLDER: Bride Family Phone 2]"]
+    phones: ["9879943060", "9925503080"]
   },
   venues: {
-    brideHome: { label: { gu: "શુભ સ્થળ (કન્યાપક્ષના પ્રસંગો)", en: "Bride's Home / Ceremony Location" }, gu: "[PLACEHOLDER: કન્યાપક્ષનું શુભ સ્થળ સરનામું]", en: "[PLACEHOLDER: Bride-side Ceremony Address]",
-                 map: "https://www.google.com/maps/search/?api=1&query=Mahisagar%2C+Gujarat", embed: "https://maps.google.com/maps?q=Mahisagar,+Gujarat&output=embed" },
-    lunawada: { label: { gu: "લગ્ન સ્થળ (હસ્ત મેળાપ)", en: "Wedding Venue (Hastmelap)" }, gu: "મોતીબાગ પાર્ટી પ્લોટ, મોડાસા રોડ, લુણાવાડા, ગુજરાત", en: "Motibag Party Plot, Modasa Road, Lunawada, Gujarat",
-                map: "https://www.google.com/maps/search/?api=1&query=Motibag+Party+Plot%2C+Modasa+Road%2C+Lunawada%2C+Gujarat", embed: "https://maps.google.com/maps?q=Motibag+Party+Plot,+Lunawada,+Gujarat&output=embed" }
+    brideHome: { label: { gu: "શુભ સ્થળ (૧૦ ડિસેમ્બરના પ્રસંગો)", en: "Shubh Sthal (10 Dec Ceremonies)" },
+                 gu: "શ્રેય હોસ્પિટલ, ગાયત્રી મંદિર સામે, મુ.પો.તા. કોઠંબા, જિ. મહીસાગર",
+                 en: "Shrey Hospital, Opp. Gayatri Mandir, Kothamba, Dist. Mahisagar",
+                 map: "https://www.google.com/maps/search/?api=1&query=Shrey+Hospital+Kothamba+Mahisagar+Gujarat",
+                 embed: "https://maps.google.com/maps?q=Kothamba,+Mahisagar,+Gujarat&output=embed" },
+    lunawada: { label: { gu: "શુભ લગ્ન સ્થળ (૧૧ ડિસેમ્બર)", en: "Wedding Venue (11 Dec)" },
+                gu: "મોતીબાગ પાર્ટી પ્લોટ, મોડાસા રોડ, લુણાવાડા, જિ. મહીસાગર",
+                en: "Motibag Party Plot, Modasa Road, Lunawada, Dist. Mahisagar",
+                map: "https://www.google.com/maps/search/?api=1&query=Motibag+Party+Plot%2C+Modasa+Road%2C+Lunawada%2C+Gujarat",
+                embed: "https://maps.google.com/maps?q=Motibag+Party+Plot,+Lunawada,+Gujarat&output=embed" }
   },
   days: [
-    { id: "d1", tab: { gu: "પ્રસંગ ૧", en: "Day 1" }, mood: "sacred",
+    { id: "d1", tab: { gu: "૧૦ ડિસે · ગુરુવાર", en: "10 Dec · Thu" }, mood: "garba",
       events: [
-        { art: "evMehendi", time: { gu: "[PLACEHOLDER: મહેંદી સમય]", en: "[PLACEHOLDER: Mehendi Time]" }, name: { gu: "મહેંદી", en: "Mehendi" }, text: { gu: "ડૉ. શ્રદ્ધાના હાથમાં શુકનવંતી મહેંદી.", en: "Auspicious Mehendi celebration for Dr. Shraddha." } },
-        { art: "evSthapna", time: { gu: "[PLACEHOLDER: ગણેશ સ્થાપના સમય]", en: "[PLACEHOLDER: Sthapna Time]" }, name: { gu: "ગણેશ સ્થાપના અને મંડપ મુહૂર્ત", en: "Ganesh Sthapna & Mandap" }, text: { gu: "શ્રી ગણેશ પૂજન સાથે માંગલિક પ્રસંગોનો પ્રારંભ.", en: "Invoking Lord Ganesha's blessings and raising the Mandap." } }
+        { art: "evSthapna", time: { gu: "૧૦ ડિસે · સવારે ૭:૦૦", en: "10 Dec · 7:00 AM" }, name: { gu: "ગણેશ સ્થાપના", en: "Ganesh Sthapna" }, text: { gu: "શ્રી ગણેશજીની સ્થાપના સાથે સોનેરી પ્રસંગોનો શુભ પ્રારંભ (શ્રેય હોસ્પિટલ, કોઠંબા).", en: "Ceremonies begin by invoking Lord Ganesha at Shrey Hospital, Kothamba." } },
+        { art: "evMandap", time: { gu: "૧૦ ડિસે · સવારે ૯:૦૦", en: "10 Dec · 9:00 AM" }, name: { gu: "મંડપ મુહૂર્ત", en: "Mandap Muhurt" }, text: { gu: "શુભ મુહૂર્તે લગ્ન મંડપનું રોપણ.", en: "Raising the wedding mandap at the auspicious hour." } },
+        { art: "evGrahshanti", time: { gu: "૧૦ ડિસે · બપોરે ૧૨:૦૦", en: "10 Dec · 12:00 PM" }, name: { gu: "ગ્રહશાંતિ", en: "Grahshanti" }, text: { gu: "શુભ લગ્ન માટે વૈદિક ગ્રહશાંતિ પૂજન.", en: "Sacred Grahshanti prayers for harmony and blessings." } },
+        { art: "evMameru", time: { gu: "૧૦ ડિસે · બપોરે ૩:૦૦", en: "10 Dec · 3:00 PM" }, name: { gu: "મામેરું", en: "Mameru" }, text: { gu: "વરધરી નિવાસી મોસાળ પક્ષ ભેટ અને આશીર્વાદ સાથે મામેરું શોભાવશે.", en: "Maternal family from Vardhari arrives with gifts and blessings." } },
+        { art: "evBhojan", time: { gu: "૧૦ ડિસે · સાંજે ૪:૧૫ થી આગમન સુધી", en: "10 Dec · 4:15 PM onwards" }, name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" }, text: { gu: "સ્થળ: શ્રેય હોસ્પિટલ, કોઠંબા.", en: "Dinner reception at Shrey Hospital, Kothamba." } },
+        { art: "evGarba", time: { gu: "૧૦ ડિસે · રાત્રે ૮:૦૦", en: "10 Dec · 8:00 PM" }, name: { gu: "રાસ-ગરબા", en: "Ras-Garba" }, text: { gu: "પરિવાર અને સ્નેહીજનો સાથે ગરબાની રમઝટ.", en: "An evening of Ras & Garba with family and friends." } }
       ] },
-    { id: "d2", tab: { gu: "રાસ-ગરબા અને મામેરું", en: "Garba & Mameru" }, mood: "garba",
+    { id: "d2", tab: { gu: "૧૧ ડિસે · શુક્રવાર", en: "11 Dec · Fri" }, mood: "shehnai",
       events: [
-        { art: "evGrahshanti", time: { gu: "[PLACEHOLDER: ગ્રહશાંતિ સમય]", en: "[PLACEHOLDER: Grahshanti Time]" }, name: { gu: "ગ્રહશાંતિ", en: "Grahshanti" }, text: { gu: "શુભ લગ્ન માટે વૈદિક ગ્રહશાંતિ પૂજન.", en: "Sacred Grahshanti prayers." } },
-        { art: "evGarba", time: { gu: "[PLACEHOLDER: રાસ-ગરબા સમય]", en: "[PLACEHOLDER: Garba Time]" }, name: { gu: "રાસ-ગરબા", en: "Ras-Garba" }, text: { gu: "પરિવાર અને સ્નેહીજનો સાથે ગરબાની રમઝટ.", en: "An evening of Ras & Garba with family and friends." } },
-        { art: "evMameru", time: { gu: "[PLACEHOLDER: મામેરું સમય]", en: "[PLACEHOLDER: Mameru Time]" }, name: { gu: "મામેરું", en: "Mameru" }, text: { gu: "મોસાળ પક્ષના આશીર્વાદ અને ભેટ.", en: "Maternal family arrives with blessings and gifts." } }
-      ] },
-    { id: "d3", tab: { gu: "૧૧ ડિસે · લગ્ન", en: "11 Dec · Wedding" }, mood: "shehnai",
-      events: [
-        { art: "evJan", time: { gu: "[PLACEHOLDER: જાન આગમન સમય]", en: "[PLACEHOLDER: Jan Aagman Time]" }, name: { gu: "જાન આગમન", en: "Jan Aagman" }, text: { gu: "વરરાજા ડૉ. દર્શિતની જાનનું ભવ્ય સ્વાગત.", en: "Welcoming Dr. Darshit and the groom's procession." } },
-        { art: "evBhojan", time: { gu: "[PLACEHOLDER: ભોજન સમય]", en: "[PLACEHOLDER: Feast Time]" }, name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" }, text: { gu: "પરિવાર અને મહેમાનો સાથે સ્નેહભોજન.", en: "Wedding feast with family and guests." } },
-        { art: "coupleHastmedap", featured: true, time: { gu: "સાંજે ૭:૦૦", en: "7:00 PM" }, name: { gu: "હસ્ત મેળાપ", en: "Hastmelap" }, text: { gu: "મોતીબાગ પાર્ટી પ્લોટ, લુણાવાડા ખાતે ડૉ. શ્રદ્ધા અને ડૉ. દર્શિતના શુભ લગ્ન.", en: "At Motibag Party Plot, Lunawada, Dr. Shraddha & Dr. Darshit unite in marriage." } }
+        { art: "evBhojan", time: { gu: "૧૧ ડિસે · સાંજે ૫:૧૫ થી આગમન સુધી", en: "11 Dec · 5:15 PM onwards" }, name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" }, text: { gu: "મોતીબાગ પાર્ટી પ્લોટ, મોડાસા રોડ, લુણાવાડા.", en: "Wedding feast at Motibag Party Plot, Modasa Road, Lunawada." } },
+        { art: "coupleHastmedap", featured: true, time: { gu: "૧૧ ડિસે · સાંજે ૭:૧૫", en: "11 Dec · 7:15 PM" }, name: { gu: "હસ્ત મેળાપ", en: "Hastmelap" }, text: { gu: "મોતીબાગ પાર્ટી પ્લોટ, લુણાવાડા ખાતે ડૉ. શ્રદ્ધા અને ડૉ. દર્શિતના શુભ લગ્ન.", en: "At Motibag Party Plot, Lunawada, Dr. Shraddha & Dr. Darshit unite in marriage." } }
       ] }
   ],
   ui: {
@@ -385,6 +397,8 @@ const html = `
       <h2 class="gu-d">${both({ gu: "આપ સહકુટુંબ પધારશોજી", en: "You Are Warmly Invited" })}</h2>
     </div>
     <div class="kankotri-box">
+      <p class="kankotri-text gu" style="font-weight:600;color:var(--kumkum);margin-bottom:.75rem">${both(C.blessing.shloka)}</p>
+      <p class="kankotri-text gu" style="margin-bottom:1rem">${both(C.blessing.greeting)}</p>
       <p class="kankotri-text gu">${both(C.blessing.invite)}</p>
       <p class="kankotri-sign gu-d">${both(C.blessing.from)}</p>
     </div>
