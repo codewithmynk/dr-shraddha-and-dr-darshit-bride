@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Mukta+Vaani:wght@400;500;600&family=Rasa:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="a/ds-couple.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="a/ds-bride-hero.jpg" fetchpriority="high">
 <link rel="prefetch" href="a/door-santoor.1972965edd.mp3">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
@@ -55,25 +55,36 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .gate-stage{position:fixed;inset:0;z-index:70;overflow:hidden;cursor:pointer;
   background:radial-gradient(circle at 50% 45%,#521843 0%,var(--plum-deep) 85%)}
 .gate-stage.leaving{pointer-events:none}
-.curtain{position:absolute;top:0;bottom:0;width:52%;transition:transform 1.45s cubic-bezier(.45,0,.2,1) .25s;
-  background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0px,rgba(255,255,255,.04) 14px,rgba(0,0,0,.18) 28px),
-    linear-gradient(160deg,#194a38 0%,var(--emerald) 55%,var(--emerald-deep) 100%);
-  box-shadow:inset 0 0 60px rgba(0,0,0,.6)}
-.curtain.l{left:0;border-right:2px solid var(--gold-bright)}
-.curtain.r{right:0;border-left:2px solid var(--gold-bright)}
-.gate-stage.leaving .curtain.l{transform:translateX(-102%)}
-.gate-stage.leaving .curtain.r{transform:translateX(102%)}
-.mogra-top{position:absolute;top:0;left:0;right:0;height:68px;pointer-events:none;z-index:2;transition:opacity .5s}
+.gate-stage .decor-layer{z-index:3}
+.gate-stage.leaving .decor-layer{opacity:0;transition:opacity .5s}
+.curtain{position:absolute;top:0;bottom:0;width:50.5%;z-index:2;transition:transform 1.45s cubic-bezier(.45,0,.2,1) .25s;
+  background:
+    radial-gradient(ellipse at 100% 50%,rgba(250,226,168,.16) 0%,transparent 55%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0px,rgba(255,255,255,.045) 16px,rgba(0,0,0,.22) 32px),
+    linear-gradient(160deg,#1d5641 0%,var(--emerald) 52%,var(--emerald-deep) 100%);
+  box-shadow:inset 0 0 80px rgba(0,0,0,.68)}
+.curtain::after{content:"";position:absolute;top:24px;bottom:24px;width:10px;border-top:1px solid rgba(250,226,168,.5);border-bottom:1px solid rgba(250,226,168,.5)}
+.curtain.l{left:0;border-right:2.5px solid var(--gold-bright)}
+.curtain.l::after{right:10px;border-right:1px dashed rgba(250,226,168,.65)}
+.curtain.r{right:0;border-left:2.5px solid var(--gold-bright);
+  background:
+    radial-gradient(ellipse at 0% 50%,rgba(250,226,168,.16) 0%,transparent 55%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0px,rgba(255,255,255,.045) 16px,rgba(0,0,0,.22) 32px),
+    linear-gradient(200deg,#1d5641 0%,var(--emerald) 52%,var(--emerald-deep) 100%)}
+.curtain.r::after{left:10px;border-left:1px dashed rgba(250,226,168,.65)}
+.gate-stage.leaving .curtain.l{transform:translateX(-103%)}
+.gate-stage.leaving .curtain.r{transform:translateX(103%)}
+.mogra-top{position:absolute;top:0;left:0;right:0;height:86px;pointer-events:none;z-index:4;transition:opacity .5s}
 .gate-stage.leaving .mogra-top{opacity:0}
-.lotus-btn-wrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;text-align:center;transition:transform .7s,opacity .6s .4s}
+.lotus-btn-wrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;text-align:center;transition:transform .7s,opacity .6s .4s}
 .gate-stage.leaving .lotus-btn-wrap{transform:translate(-50%,-50%) scale(1.22);opacity:0}
-.lotus-seal{width:clamp(164px,40vw,220px);aspect-ratio:1;border:0;background:transparent;cursor:pointer;position:relative;
-  filter:drop-shadow(0 18px 36px rgba(0,0,0,.65))}
+.lotus-seal{width:clamp(196px,46vw,256px);aspect-ratio:1;border:0;background:transparent;cursor:pointer;position:relative;
+  filter:drop-shadow(0 20px 44px rgba(0,0,0,.72))}
 .lotus-seal svg{width:100%;height:100%;display:block}
-.lotus-ring{position:absolute;inset:-8px;border-radius:50%;border:1.5px solid rgba(250,226,168,.7);animation:ringPulse 2.6s ease-out infinite}
-@keyframes ringPulse{0%{opacity:.8;transform:scale(.94)}to{opacity:0;transform:scale(1.25)}}
-.gate-cta{margin-top:.85rem;display:inline-block;padding:.5rem 1.35rem;border-radius:999px;background:rgba(158,36,27,.92);
-  border:1px solid var(--gold-bright);color:var(--gold-bright);font-size:.86rem;letter-spacing:.1em;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.lotus-ring{position:absolute;inset:8px;border-radius:50%;border:1.5px solid rgba(250,226,168,.65);animation:ringPulse 2.6s ease-out infinite}
+@keyframes ringPulse{0%{opacity:.85;transform:scale(.94)}to{opacity:0;transform:scale(1.22)}}
+.gate-cta{margin-top:.85rem;display:inline-block;padding:.55rem 1.45rem;border-radius:999px;background:linear-gradient(135deg,#9e241b,#6d1222);
+  border:1.5px solid var(--gold-bright);color:var(--gold-bright);font-size:.88rem;letter-spacing:.08em;box-shadow:0 10px 26px rgba(0,0,0,.5)}
 .gate-cta .gu{font-size:1rem;letter-spacing:0}
 
 /* ---------- floating decor: mogra, rose petals, lanterns & stars ---------- */
@@ -315,7 +326,7 @@ const CONFIG = {
   }
 };
 </script>
-<script>window.ASSETS = {"paper": "a/paper.a3c7ff158f.webp", "dsCouple": "a/ds-couple.jpg", "dsCake": "a/ds-cake.jpg", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evMehendi": "a/ev-mehendi.jpg", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evGarba": "a/ev-garba.jpg", "evMameru": "a/ev-mameru.jpg", "evJan": "a/ev-jan.jpg", "evBhojan": "a/ev-bhojan.jpg", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
+<script>window.ASSETS = {"paper": "a/paper.a3c7ff158f.webp", "dsCouple": "a/ds-bride-hero.jpg", "dsCake": "a/ds-bride-pair.jpg", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evMehendi": "a/ev-mehendi.jpg", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evGarba": "a/ev-garba.jpg", "evMameru": "a/ev-mameru.jpg", "evJan": "a/ev-jan.jpg", "evBhojan": "a/ev-bhojan.jpg", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
 <script>
 (() => {
 document.body.classList.add("locked");
@@ -327,27 +338,33 @@ const src = k => (window.ASSETS && window.ASSETS[k]) || k;
 
 const mograToran = () => {
   let strand = "";
-  for (let x = 44; x < 1440; x += 88) {
-    strand += `<g transform="translate(${x} 16)" class="sway" style="animation-delay:${(x % 5) * -.4}s">
-      <circle cx="0" cy="14" r="5" fill="#fffdf8"/><circle cx="0" cy="26" r="5" fill="#fffdf8"/><circle cx="0" cy="38" r="5" fill="#fffdf8"/>
-      <circle cx="0" cy="50" r="6.5" fill="#e86a88"/><circle cx="0" cy="50" r="2.5" fill="#fae2a8"/>
-      <path d="M-8 6 C-12 16 -8 24 -2 28 M8 6 C12 16 8 24 2 28" stroke="#47875d" stroke-width="1.4" fill="none"/>
-    </g>`;
+  for (let x = 36; x < 1440; x += 72) {
+    const isLong = (x / 36) % 2 === 1;
+    strand += `<g transform="translate(${x} 14)"><g class="sway" style="animation-delay:${(x % 5) * -.45}s">
+      <path d="M-9 0 C-13 12 -9 22 -3 25 M9 0 C13 12 9 22 3 25" stroke="#5ea873" stroke-width="1.6" fill="none"/>
+      <circle cx="0" cy="11" r="4.8" fill="#fffdf8"/><circle cx="0" cy="22" r="4.8" fill="#fffdf8"/><circle cx="0" cy="33" r="4.8" fill="#fffdf8"/>
+      ${isLong ? `<circle cx="0" cy="44" r="4.8" fill="#fffdf8"/><circle cx="0" cy="56" r="7" fill="#e86a88"/><circle cx="0" cy="56" r="2.8" fill="#fae2a8"/>` : `<circle cx="0" cy="44" r="6" fill="#f5a623"/><circle cx="0" cy="44" r="2.2" fill="#fffdf8"/>`}
+    </g></g>`;
   }
-  return `<div class="mogra-top" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="xMidYMin slice" style="width:100%;height:100%"><path d="M0 14 Q44 24 88 14 T176 14 T264 14 T352 14 T440 14 T528 14 T616 14 T704 14 T792 14 T880 14 T968 14 T1056 14 T1144 14 T1232 14 T1320 14 T1408 14" fill="none" stroke="#fae2a8" stroke-width="2"/>${strand}</svg></div>`;
+  return `<div class="mogra-top" aria-hidden="true"><svg viewBox="0 0 1440 86" preserveAspectRatio="xMidYMin slice" style="width:100%;height:100%"><path d="M0 12 Q36 22 72 12 T144 12 T216 12 T288 12 T360 12 T432 12 T504 12 T576 12 T648 12 T720 12 T792 12 T864 12 T936 12 T1008 12 T1080 12 T1152 12 T1224 12 T1296 12 T1368 12 T1440 12" fill="none" stroke="#fae2a8" stroke-width="2.4"/>${strand}</svg></div>`;
 };
 
 const lotusSealSvg = () => {
-  let petals = "";
+  let outer = "", inner = "";
   for (let i = 0; i < 12; i++) {
-    const a = i * 30;
-    petals += `<path d="M110 18 C122 44 122 66 110 80 C98 66 98 44 110 18Z" fill="${i % 2 ? "#f497ad" : "#e26d8a"}" stroke="#fae2a8" stroke-width="1" transform="rotate(${a} 110 110)"/>`;
+    outer += `<path d="M120 14 C136 38 140 62 120 82 C100 62 104 38 120 14Z" fill="#b83b64" stroke="#fae2a8" stroke-width="1.1" transform="rotate(${i * 30} 120 120)"/>`;
+    inner += `<path d="M120 26 C134 48 134 68 120 84 C106 68 106 48 120 26Z" fill="#f29cb3" stroke="#fae2a8" stroke-width="1" transform="rotate(${i * 30 + 15} 120 120)"/>`;
   }
-  return `<svg viewBox="0 0 220 220" aria-hidden="true">${petals}
-    <circle cx="110" cy="110" r="62" fill="#5c0f28" stroke="#fae2a8" stroke-width="2"/>
-    <text x="110" y="98" text-anchor="middle" font-size="18" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" fill="#fae2a8">Dr. Shraddha</text>
-    <text x="110" y="116" text-anchor="middle" font-size="13" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" fill="#f8b8c8">&amp;</text>
-    <text x="110" y="135" text-anchor="middle" font-size="18" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" fill="#fae2a8">Dr. Darshit</text>
+  return `<svg viewBox="0 0 240 240" aria-hidden="true">
+    <defs><radialGradient id="lotusCore" cx="50%" cy="40%" r="60%"><stop offset="0%" stop-color="#7c1537"/><stop offset="100%" stop-color="#3b081b"/></radialGradient></defs>
+    ${outer}${inner}
+    <circle cx="120" cy="120" r="68" fill="url(#lotusCore)" stroke="#fae2a8" stroke-width="2.5"/>
+    <circle cx="120" cy="120" r="61" fill="none" stroke="#d4a24c" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="120" y="92" text-anchor="middle" font-size="9.5" font-family="Mukta Vaani,sans-serif" fill="#fae2a8" opacity=".9">॥ શ્રી ગણેશાય નમઃ ॥</text>
+    <text x="120" y="114" text-anchor="middle" font-size="17" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" fill="#fff8e8">Dr. Shraddha</text>
+    <text x="120" y="130" text-anchor="middle" font-size="13" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" fill="#f8b8c8">&amp;</text>
+    <text x="120" y="148" text-anchor="middle" font-size="17" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" fill="#fff8e8">Dr. Darshit</text>
+    <text x="120" y="166" text-anchor="middle" font-size="9" font-family="Plus Jakarta Sans,sans-serif" letter-spacing="2" fill="#fae2a8">11 · 12 · 2026</text>
   </svg>`;
 };
 
