@@ -152,12 +152,28 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .fam-card .sub{font-size:.9rem;color:var(--sage);margin-top:.25rem;font-weight:500}
 .fam-card ul{list-style:none;margin-top:1rem;display:grid;gap:.5rem;font-size:.96rem}
 
-.duo-gallery{display:grid;gap:1.75rem;max-width:44rem;margin:0 auto;align-items:center}
-@media(min-width:680px){.duo-gallery{grid-template-columns:1fr 1fr}}
-.g-frame{padding:8px;background:linear-gradient(145deg,var(--gold-bright),var(--gold));border-radius:999px 999px 20px 20px;box-shadow:0 22px 46px rgba(0,0,0,.45);cursor:zoom-in}
-.g-frame.circle{border-radius:50%}
-.g-frame img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 18%;border-radius:999px 999px 14px 14px}
-.g-frame.circle img{border-radius:50%}
+.duo-gallery{position:relative;display:grid;gap:2.25rem;max-width:52rem;margin:0 auto;align-items:center;padding:1rem .25rem}
+@media(min-width:740px){.duo-gallery{grid-template-columns:1fr 1fr;gap:2.75rem}}
+.g-seal{display:none}
+@media(min-width:740px){.g-seal{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:4;width:58px;height:58px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--gold-bright),var(--gold));border:2px solid #fff6dc;
+  box-shadow:0 10px 26px rgba(0,0,0,.5);display:grid;place-items:center;color:var(--plum-deep);font-family:"Playfair Display",serif;font-size:.9rem;font-weight:700;letter-spacing:.04em;pointer-events:none}}
+.g-frame{position:relative;padding:12px 12px 14px;background:linear-gradient(155deg,#fffdf8,#f5e7cb);border:2px solid var(--gold-bright);
+  border-radius:1.35rem;box-shadow:0 26px 54px rgba(0,0,0,.48),inset 0 0 0 1px rgba(181,131,42,.35);cursor:zoom-in;
+  transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s ease}
+.g-frame:nth-of-type(1){transform:rotate(-1.8deg)}
+.g-frame:nth-of-type(2){transform:rotate(1.8deg)}
+.g-frame:hover,.g-frame:focus-visible{transform:rotate(0deg) translateY(-6px);box-shadow:0 34px 66px rgba(0,0,0,.6);outline:none}
+.g-frame::before,.g-frame::after{content:"";position:absolute;width:18px;height:18px;border:2px solid var(--gold);pointer-events:none}
+.g-frame::before{top:6px;left:6px;border-right:0;border-bottom:0;border-radius:6px 0 0 0}
+.g-frame::after{bottom:6px;right:6px;border-left:0;border-top:0;border-radius:0 0 6px 0}
+.g-mat{overflow:hidden;border-radius:.9rem;border:1px solid rgba(181,131,42,.45);background:var(--plum-deep)}
+.g-frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;transition:transform .55s ease}
+.g-frame:hover img{transform:scale(1.04)}
+.g-cap{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.75rem;padding:0 .25rem;color:var(--plum-deep)}
+.g-cap-title{font-family:"Playfair Display",serif;font-size:.95rem;font-weight:600;color:var(--plum)}
+.g-cap-pill{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:.24rem .62rem;border-radius:999px;
+  background:rgba(139,30,63,.1);color:var(--kumkum);border:1px solid rgba(139,30,63,.25);white-space:nowrap}
 
 .venues-grid{display:grid;gap:1.5rem}
 @media(min-width:768px){.venues-grid{grid-template-columns:1fr 1fr}}
@@ -220,19 +236,21 @@ const CONFIG = {
                en: "Son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben Bharatbhai Patel (Savgadh, currently Santrampur)" }
   },
   photos: [
-    { key: "dsCouple", alt: "Dr. Shraddha and Dr. Darshit", shape: "arch" },
-    { key: "dsCake", alt: "Dr. Shraddha and Dr. Darshit engagement", shape: "circle" }
+    { key: "dsCouple", alt: "Dr. Shraddha and Dr. Darshit", caption: { gu: "ડૉ. શ્રદ્ધા અને ડૉ. દર્શિત", en: "Dr. Shraddha & Dr. Darshit" } },
+    { key: "dsCake", alt: "Dr. Shraddha and Dr. Darshit engagement", caption: { gu: "સગાઈની મધુર પળો", en: "Engagement Moments" } }
   ],
   audio: { doorOpen: "audioDoor", tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" }, defaultMood: "sacred" },
   blessing: {
-    invocation: { gu: "॥ જય શ્રી અંબે ॥", en: "Jay Shree Ambe" },
+    invocation: { gu: "॥ શ્રી ગણેશાય નમઃ ॥  ·  ॥ જય શ્રી અંબે ॥", en: "Shree Ganeshaya Namah  ·  Jay Shree Ambe" },
     shloka: { gu: "॥ વક્રતુંડ મહાકાય સૂર્યકોટી સમપ્રભ, નિર્વિઘ્ને કુરુ મે દેવ સર્વકાર્યેષુ સર્વદા ॥", en: "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarva-Karyeshu Sarvada" },
     greeting: { gu: "સ્વસ્તિ શ્રી ગામ કોઠંબાથી આમંત્રણ પાઠવનાર સ્વ. શ્રી પ્રભુદાસ મંગળભાઈ પટેલ તથા સ્વ. અરૂણાબેન પ્રભુદાસના જય શ્રી કૃષ્ણ વાંચશોજી.",
                 en: "From Kothamba, Late Shri Prabhudas Mangalbhai Patel & Late Arunaben Prabhudas send warm greetings of Jay Shree Krishna." },
     invite: { gu: "સહર્ષ જણાવવાનું કે શ્રી અંબેમાની અસીમ કૃપાથી અમારા સુપુત્ર શ્રી ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ તથા અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલની સુપુત્રી ચિ.ડૉ. શ્રદ્ધા સંગ ચિ.ડૉ. દર્શિત (ગામ: સવગઢ, હાલ સંતરામપુર નિવાસી શ્રી ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા અ.સૌ. લતાબેન ભરતભાઈ પટેલના સુપુત્ર સાથે) સંવત ૨૦૮૩ના માગશર સુદ બીજ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ના શુભ દિને વૈદિક મંત્રોના ધ્વનિ અને અગ્નિદેવની પવિત્ર સાક્ષીએ સપ્તપદીના સાત ફેરા ફરીને પ્રભુતામાં પગલાં પાડશે. તો આ શુભ પ્રસંગે નવદંપતિને અંતઃકરણના આશીર્વાદ આપવા સહપરિવાર પધારી શોભામાં અભિવૃદ્ધિ કરશોજી.",
               en: "By the boundless grace of Maa Ambe, Dr. Shraddha (daughter of Dr. Kiritbhai Prabhudas Patel & Smt. Diptiben Kiritbhai Patel) and Dr. Darshit (son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben Bharatbhai Patel of Savgadh / Santrampur) will unite in sacred marriage on Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and bless the couple." },
-    from: { gu: "લિ. ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ, અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલ, ડૉ. શ્રેય કિરીટભાઈ પટેલ (M.B.B.S., D.M.R.E., M.D. General Medicine) તથા સર્વ કુટુંબીજનો",
-            en: "With love, Dr. Kiritbhai Prabhudas Patel, Smt. Diptiben Kiritbhai Patel, Dr. Shrey Kiritbhai Patel (M.B.B.S., D.M.R.E., M.D. General Medicine) & Family" }
+    verse: { gu: "નાના મુખે મંગલગાન, હૈયે હરખ અપાર — અમારી ફોઈ/માસી/દીદીના લગ્ન પ્રસંગે કરીએ સૌનો સત્કાર, આશિષ અને પ્રેમ લઈને પધારજો સહપરિવાર.",
+             en: "With joyful songs on young lips and boundless happiness in our hearts — come with your family, bringing love and blessings to celebrate this wedding." },
+    from: { gu: "લિ. ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ, અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલ, શ્રીમાન અલ્કેશભાઈ પ્રભુદાસ પટેલ, સ્વ. અંજનાબેન અલ્કેશભાઈ પટેલ, ડૉ. શ્રેય કિરીટભાઈ પટેલ (M.B.B.S., D.M.R.E., M.D. General Medicine) તથા સર્વ કુટુંબીજનો",
+            en: "With love, Dr. Kiritbhai Prabhudas Patel, Smt. Diptiben Kiritbhai Patel, Shri Alkeshbhai Prabhudas Patel, Late Smt. Anjanaben Alkeshbhai Patel, Dr. Shrey Kiritbhai Patel (M.B.B.S., D.M.R.E., M.D. General Medicine) & Family" }
   },
   families: [
     { side: { gu: "નિમંત્રક (કન્યાપક્ષ)", en: "Inviting You (Bride's Side)" }, name: { gu: "પટેલ પરિવાર", en: "Patel Parivar" },
@@ -240,6 +258,8 @@ const CONFIG = {
       members: [
         { gu: "ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ", en: "Dr. Kiritbhai Prabhudas Patel" },
         { gu: "અ.સૌ. દિપ્તીબેન કિરીટભાઈ પટેલ", en: "Smt. Diptiben Kiritbhai Patel" },
+        { gu: "શ્રીમાન અલ્કેશભાઈ પ્રભુદાસ પટેલ", en: "Shri Alkeshbhai Prabhudas Patel" },
+        { gu: "સ્વ. અંજનાબેન અલ્કેશભાઈ પટેલ", en: "Late Smt. Anjanaben Alkeshbhai Patel" },
         { gu: "ડૉ. શ્રેય કિરીટભાઈ પટેલ (M.B.B.S., D.M.R.E., M.D. General Medicine)", en: "Dr. Shrey Kiritbhai Patel (M.B.B.S., D.M.R.E., M.D. General Medicine)" } ] },
     { side: { gu: "વરપક્ષ", en: "Groom's Family" }, name: { gu: "પટેલ પરિવાર", en: "Patel Parivar" },
       place: { gu: "ગામ: સવગઢ (હાલ સંતરામપુર)", en: "Savgadh (Currently Santrampur)" },
@@ -400,6 +420,7 @@ const html = `
       <p class="kankotri-text gu" style="font-weight:600;color:var(--kumkum);margin-bottom:.75rem">${both(C.blessing.shloka)}</p>
       <p class="kankotri-text gu" style="margin-bottom:1rem">${both(C.blessing.greeting)}</p>
       <p class="kankotri-text gu">${both(C.blessing.invite)}</p>
+      <p class="kankotri-text gu" style="margin-top:1rem;color:var(--kumkum);font-style:italic">${both(C.blessing.verse)}</p>
       <p class="kankotri-sign gu-d">${both(C.blessing.from)}</p>
     </div>
     <div class="bio-grid">
@@ -451,7 +472,8 @@ const html = `
       <h2 class="gu-d">${both({ gu: "અમારી જોડી", en: "Together" })}</h2>
     </div>
     <div class="duo-gallery">
-      ${C.photos.map(p => `<figure class="g-frame ${p.shape === "circle" ? "circle" : ""}" tabindex="0" role="button" data-src="${src(p.key)}"><img src="${src(p.key)}" alt="${esc(p.alt)}" loading="lazy"></figure>`).join("")}
+      <div class="g-seal" aria-hidden="true">S &hearts; D</div>
+      ${C.photos.map(p => `<figure class="g-frame" tabindex="0" role="button" data-src="${src(p.key)}"><div class="g-mat"><img src="${src(p.key)}" alt="${esc(p.alt)}" loading="lazy"></div><figcaption class="g-cap"><span class="g-cap-title">${both(p.caption)}</span><span class="g-cap-pill">${both({ gu: "જુઓ", en: "View" })}</span></figcaption></figure>`).join("")}
     </div>
   </div>
 </section>
